@@ -1,0 +1,1 @@
+"SampleID"	"Haplogroup"	"Rank"	"Quality"	"Range"
