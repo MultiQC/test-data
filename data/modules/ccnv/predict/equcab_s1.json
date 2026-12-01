@@ -1,0 +1,49 @@
+{
+  "schema_version": "2.0.0",
+  "mode": "germline",
+  "sample": "equcab_s1",
+  "sex": null,
+  "read_metrics": {
+    "effective_reads_examined": 37031218,
+    "effective_reads_kept": 14658251,
+    "autosomal_reads_kept": 13957163,
+    "sex_reads_kept": 701088,
+    "filter_drops": {
+      "unmapped": 306796,
+      "mapq": 3290553,
+      "duplicate": 3620608,
+      "secondary": 0,
+      "supplementary": 0,
+      "improper_pair": 496763,
+      "no_start": 0
+    },
+    "total_bins": 26853,
+    "usable_bins": 23906,
+    "masked_bins": 2947,
+    "mean_bin_count": 545.870145,
+    "median_bin_count": 581.0,
+    "lambda_gc": 1.673778
+  },
+  "cnv_summary": {
+    "total_segments": 366,
+    "gain_calls": 16,
+    "loss_calls": 31,
+    "discordant_segments": 0
+  },
+  "fragmentomics": {
+    "paired_end": true,
+    "total_paired_fragments": 13381062,
+    "chromatosome_mode_bp": 155.0,
+    "core_shoulder_bp": 135.0,
+    "sizing_shift_bp": -11.0,
+    "self_referenced_peak_ratio": 1.118217,
+    "dinucleosome_fraction": 0.145273,
+    "high_mw_fraction": 0.371228,
+    "helical_10bp_amplitude": 1.3e-05,
+    "motif_diversity_score": 0.967007,
+    "warnings": [
+      "WARN_HIGH_LEUKOCYTE_DNA"
+    ]
+  },
+  "prenatal": null
+}
