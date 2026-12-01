@@ -1,0 +1,80 @@
+{
+  "overall_verdict": "WARN",
+  "worst_severity": 1,
+  "messages": [
+    "[autosomal] n_refs<150 in 2498 bins (10.45%)",
+    "flat FASTA reference lacks empirical cohort noise models and sex branches"
+  ],
+  "parameters": {
+    "bin_size": 100000,
+    "mode": "germline",
+    "prenatal_bin_size": null,
+    "pca_components": 0,
+    "min_ref_bins": 150,
+    "flat": true,
+    "autosomal_contigs": [
+      "chr1",
+      "chr2",
+      "chr3",
+      "chr4",
+      "chr5",
+      "chr6",
+      "chr7",
+      "chr8",
+      "chr9",
+      "chr10",
+      "chr11",
+      "chr12",
+      "chr13",
+      "chr14",
+      "chr15",
+      "chr16",
+      "chr17",
+      "chr18",
+      "chr19",
+      "chr20",
+      "chr21",
+      "chr22",
+      "chr23",
+      "chr24",
+      "chr25",
+      "chr26",
+      "chr27",
+      "chr28",
+      "chr29",
+      "chr30",
+      "chr31",
+      "chrX"
+    ],
+    "sex_contigs": [],
+    "sex_signal_contig": null,
+    "sex_cutoff": null,
+    "sex_source": "none",
+    "gc_corrected": true,
+    "mappability_corrected": true,
+    "fragmentomics_corrected": false,
+    "min_mappability": 0.5
+  },
+  "cohort": {
+    "sample_count": 1,
+    "sample_sexes": null,
+    "sex_inference": null
+  },
+  "branches": {
+    "autosomal": {
+      "n_bins": 26853,
+      "n_valid": 23906,
+      "n_masked": 2947,
+      "mask_pct": 10.974565,
+      "mean_of_means": 0.097147,
+      "std_of_means": 0.095074,
+      "n_mean_outlier": 484,
+      "outlier_pct": 2.024596,
+      "n_low_refs": 2498,
+      "signal_contig_metrics": null,
+      "verdict": "WARN",
+      "message": "n_refs<150 in 2498 bins (10.45%)"
+    }
+  },
+  "reference_path": "flat_equCab.ccnv"
+}
