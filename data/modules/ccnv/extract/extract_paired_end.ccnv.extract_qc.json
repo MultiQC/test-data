@@ -1,0 +1,88 @@
+{
+  "schema_version": "2.0.0",
+  "sample": "extract_paired_end",
+  "bin_size": 5000,
+  "paired_end": true,
+  "contigs": 4,
+  "num_bins": 12,
+  "read_metrics": {
+    "autosomal_reads_kept": 52,
+    "effective_reads_examined": 144,
+    "effective_reads_kept": 72,
+    "filter_duplicate": 0,
+    "filter_improper_pair": 0,
+    "filter_mapq": 0,
+    "filter_no_start": 0,
+    "filter_secondary": 0,
+    "filter_supplementary": 0,
+    "filter_unmapped": 0,
+    "mate_dedup_skipped": 72,
+    "reads_filtered": 0,
+    "reads_kept": 72,
+    "reads_seen": 144,
+    "sex_reads_kept": 20
+  },
+  "fragmentomics": {
+    "paired_end": true,
+    "total_paired_fragments": 52,
+    "chromatosome_mode_bp": 167.004011,
+    "core_shoulder_bp": 135.0,
+    "sizing_shift_bp": 1.004011,
+    "self_referenced_peak_ratio": 0.538462,
+    "dinucleosome_fraction": 0.115385,
+    "high_mw_fraction": 0.230769,
+    "helical_10bp_amplitude": 0.001986,
+    "motif_diversity_score": 0.825911,
+    "warnings": [
+      "WARN_HIGH_LEUKOCYTE_DNA"
+    ]
+  },
+  "run": {
+    "tool": "ccnv",
+    "version": "1.2.0",
+    "core_version": "1.2.0",
+    "schema_version": "2.0.0",
+    "command": "extract",
+    "parameters": {
+      "prefix": "qc/extract_paired_end",
+      "threads": 1,
+      "alignment": "extract/sample_data/paired_end.bam",
+      "bin_size": 5000,
+      "fasta": null,
+      "min_mapq": 1,
+      "keep_duplicates": false,
+      "keep_secondary": false,
+      "keep_supplementary": false,
+      "allow_improper_pairs": false,
+      "all_contigs": false,
+      "checksum": true,
+      "loglevel": "WARNING"
+    },
+    "argv": [
+      "ccnv",
+      "extract",
+      "extract/sample_data/paired_end.bam",
+      "--prefix",
+      "qc/extract_paired_end",
+      "--threads",
+      "1"
+    ],
+    "loglevel": "WARNING",
+    "started_at": "2026-12-02T00:00:00Z",
+    "duration_s": 0.029,
+    "inputs": {
+      "alignment": {
+        "path": "extract/sample_data/paired_end.bam",
+        "size_bytes": 5105,
+        "sha256": "0a469f77acb6dcbdfd37ff84509b9933e34a859ee8639c8b55752212297d46be"
+      }
+    },
+    "outputs": {
+      "sample_parquet": {
+        "path": "qc/extract_paired_end.ccnv",
+        "size_bytes": 14821,
+        "sha256": "e4e32836be805b1e9020abea403374af960f1f4d0cc8223a70b1aba3602e67a7"
+      }
+    }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "schema_version": "2.0.0",
+  "mode": "germline",
+  "sample": "predict_germline_cohort",
+  "sex": "female",
+  "read_metrics": {
+    "effective_reads_examined": 499186,
+    "effective_reads_kept": 249593,
+    "autosomal_reads_kept": 142606,
+    "sex_reads_kept": 106987,
+    "filter_drops": {
+      "unmapped": 0,
+      "mapq": 0,
+      "duplicate": 0,
+      "secondary": 0,
+      "supplementary": 0,
+      "improper_pair": 0,
+      "no_start": 0
+    },
+    "total_bins": 860,
+    "usable_bins": 850,
+    "masked_bins": 10,
+    "mean_bin_count": 271.296739,
+    "median_bin_count": 296.0,
+    "lambda_gc": 1.087885
+  },
+  "cnv_summary": {
+    "total_segments": 12,
+    "gain_calls": 1,
+    "loss_calls": 3,
+    "discordant_segments": 0
+  },
+  "fragmentomics": {
+    "paired_end": true,
+    "total_paired_fragments": 142606,
+    "chromatosome_mode_bp": 167.665648,
+    "core_shoulder_bp": 150.0,
+    "sizing_shift_bp": 1.665648,
+    "self_referenced_peak_ratio": 0.208807,
+    "dinucleosome_fraction": 0.029999,
+    "high_mw_fraction": 0.030181,
+    "helical_10bp_amplitude": 0.000733,
+    "motif_diversity_score": 0.999906,
+    "warnings": []
+  },
+  "prenatal": null,
+  "run": {
+    "tool": "ccnv",
+    "version": "1.2.0",
+    "core_version": "1.2.0",
+    "schema_version": "2.0.0",
+    "command": "predict",
+    "parameters": {
+      "prefix": "qc/predict_germline_cohort",
+      "mode": "germline",
+      "plot": false,
+      "vcf": false,
+      "threads": 1,
+      "sample": "predict/germline/synthetic/cnv_events_female.ccnv",
+      "reference": "reference/synthetic_cohort/germline_ref_5kb.ccnv",
+      "sex": "autosomal",
+      "penalty": 1.0,
+      "z_threshold": 3.0,
+      "ratio_threshold": null,
+      "min_reference_bins": 3,
+      "mask_repeats": 3,
+      "max_blacklist_gap": 2000000,
+      "cytobands": null,
+      "genes": null,
+      "bins_vcf": false,
+      "fasta": null,
+      "mappability": null,
+      "gc": null,
+      "min_mappability": 0.5,
+      "twins": false,
+      "checksum": true,
+      "loglevel": "WARNING"
+    },
+    "argv": [
+      "ccnv",
+      "predict",
+      "predict/germline/synthetic/cnv_events_female.ccnv",
+      "reference/synthetic_cohort/germline_ref_5kb.ccnv",
+      "--prefix",
+      "qc/predict_germline_cohort",
+      "--mode",
+      "germline",
+      "--no-plot",
+      "--no-vcf",
+      "--threads",
+      "1"
+    ],
+    "loglevel": "WARNING",
+    "started_at": "2026-12-02T00:00:00Z",
+    "duration_s": 0.314,
+    "inputs": {
+      "sample": {
+        "path": "predict/germline/synthetic/cnv_events_female.ccnv",
+        "size_bytes": 33910,
+        "sha256": "31c38cc50b2f86a00e636491d1ad76bc6a75f910cbbb2f2db91d02c9be345e31"
+      },
+      "reference": {
+        "path": "reference/synthetic_cohort/germline_ref_5kb.ccnv",
+        "size_bytes": 44230,
+        "sha256": "78139880a6ca88a0a364a184c35992a98cc312713e39e53d71ed37a31f112b58"
+      }
+    },
+    "outputs": {
+      "bins_bed": {
+        "path": "qc/predict_germline_cohort_bins.bed.gz",
+        "size_bytes": 21337,
+        "sha256": "96548d8bc99d26164ef1ba611cf2aa72e5fcaa73237082749a24d7ff4261df8f"
+      },
+      "segments_bed": {
+        "path": "qc/predict_germline_cohort_segments.bed.gz",
+        "size_bytes": 416,
+        "sha256": "bf2e3b04f9d0cb0acd6d8e6079510f4251a939ddb3c9feee5d5efa39fdc45aab"
+      },
+      "calls_bed": {
+        "path": "qc/predict_germline_cohort_calls.bed.gz",
+        "size_bytes": 193,
+        "sha256": "482f049785ca2e98f7bd4e3c7588002dae6b8a043e98fb402115aeff76936152"
+      }
+    }
+  }
+}

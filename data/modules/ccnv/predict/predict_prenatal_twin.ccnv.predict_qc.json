@@ -1,0 +1,177 @@
+{
+  "schema_version": "2.0.0",
+  "mode": "prenatal",
+  "sample": "predict_prenatal_twin",
+  "sex": "male",
+  "read_metrics": {
+    "effective_reads_examined": 596316,
+    "effective_reads_kept": 298158,
+    "autosomal_reads_kept": 270495,
+    "sex_reads_kept": 27663,
+    "filter_drops": {
+      "unmapped": 0,
+      "mapq": 0,
+      "duplicate": 0,
+      "secondary": 0,
+      "supplementary": 0,
+      "improper_pair": 0,
+      "no_start": 0
+    },
+    "total_bins": 185,
+    "usable_bins": 185,
+    "masked_bins": 0,
+    "mean_bin_count": 1611.664865,
+    "median_bin_count": 1783.0,
+    "lambda_gc": 0.81007
+  },
+  "cnv_summary": {
+    "total_segments": 8,
+    "gain_calls": 0,
+    "loss_calls": 0,
+    "discordant_segments": 0
+  },
+  "fragmentomics": {
+    "paired_end": true,
+    "total_paired_fragments": 270495,
+    "chromatosome_mode_bp": 165.732785,
+    "core_shoulder_bp": 150.0,
+    "sizing_shift_bp": -0.267215,
+    "self_referenced_peak_ratio": 0.475806,
+    "dinucleosome_fraction": 0.02681,
+    "high_mw_fraction": 0.027087,
+    "helical_10bp_amplitude": 0.000436,
+    "motif_diversity_score": 0.999924,
+    "warnings": []
+  },
+  "prenatal": {
+    "fetal_sex": "M",
+    "gestation": "twin",
+    "fetal_sexes": [
+      "F",
+      "M"
+    ],
+    "male_ff": 0.071172,
+    "female_ff": 0.139374,
+    "twin_confidence": 0.999,
+    "active_ff": 0.210545,
+    "effective_ff": 0.425837,
+    "active_ff_se": 0.013143,
+    "active_ff_source": "FUSED",
+    "ffy": 0.071172,
+    "ffx": 0.054157,
+    "ffa": 0.204599,
+    "ff_size": 0.212475,
+    "chrx_ratio": 0.972198,
+    "chry_score": 0.004531,
+    "yfrac_threshold": 0.000886,
+    "sca": {
+      "call": "XY",
+      "is_aneuploid": false,
+      "confidence": 0.960548,
+      "chrx_zscore": -4.40508,
+      "ff_delta": -0.017015
+    },
+    "twin": {
+      "call": "FM",
+      "fetal_sexes": [
+        "F",
+        "M"
+      ],
+      "is_twin": true,
+      "twin_probability": 1.0,
+      "confidence": 0.999,
+      "posteriors": {
+        "FF": 0.0001,
+        "FM": 0.9999,
+        "MM": 0.0
+      },
+      "male_ff": 0.071172,
+      "female_ff": 0.139374
+    },
+    "low_ff_warning": false,
+    "warnings": [],
+    "origin_summary": {},
+    "lod_ff_35mb": 0.067809,
+    "lod_ff_3mb": 0.23161
+  },
+  "run": {
+    "tool": "ccnv",
+    "version": "1.2.0",
+    "core_version": "1.2.0",
+    "schema_version": "2.0.0",
+    "command": "predict",
+    "parameters": {
+      "prefix": "qc/predict_prenatal_twin",
+      "mode": "prenatal",
+      "twins": true,
+      "plot": false,
+      "vcf": false,
+      "threads": 1,
+      "sample": "predict/prenatal/synthetic/twin_fm.ccnv",
+      "reference": "predict/prenatal/synthetic/prenatal_ref_synthetic.ccnv",
+      "sex": "autosomal",
+      "penalty": 1.0,
+      "z_threshold": 3.0,
+      "ratio_threshold": null,
+      "min_reference_bins": 3,
+      "mask_repeats": 3,
+      "max_blacklist_gap": 2000000,
+      "cytobands": null,
+      "genes": null,
+      "bins_vcf": false,
+      "fasta": null,
+      "mappability": null,
+      "gc": null,
+      "min_mappability": 0.5,
+      "checksum": true,
+      "loglevel": "WARNING"
+    },
+    "argv": [
+      "ccnv",
+      "predict",
+      "predict/prenatal/synthetic/twin_fm.ccnv",
+      "predict/prenatal/synthetic/prenatal_ref_synthetic.ccnv",
+      "--prefix",
+      "qc/predict_prenatal_twin",
+      "--mode",
+      "prenatal",
+      "--twins",
+      "--no-plot",
+      "--no-vcf",
+      "--threads",
+      "1"
+    ],
+    "loglevel": "WARNING",
+    "started_at": "2026-12-02T00:00:00Z",
+    "duration_s": 0.145,
+    "inputs": {
+      "sample": {
+        "path": "predict/prenatal/synthetic/twin_fm.ccnv",
+        "size_bytes": 70141,
+        "sha256": "3f624f07b3dedf416ebff8138e5738a2be9990cd94e3740be7ff839ddea747cb"
+      },
+      "reference": {
+        "path": "predict/prenatal/synthetic/prenatal_ref_synthetic.ccnv",
+        "size_bytes": 83037,
+        "sha256": "038ca05298fcab03492d7396046969d4f4be8f82084c703e0fdcbe3b671cad3e"
+      }
+    },
+    "outputs": {
+      "bins_bed": {
+        "path": "qc/predict_prenatal_twin_bins.bed.gz",
+        "size_bytes": 4256,
+        "sha256": "0b5aa0d5325ac9b3abc16e48db1ccf380aa5ed063a8afdbd95cf537a5f4e136c"
+      },
+      "segments_bed": {
+        "path": "qc/predict_prenatal_twin_segments.bed.gz",
+        "size_bytes": 489,
+        "sha256": "cedf1ac9eb4481ad01fa26d9553a9ae09a2d952db3d5c803bf221bf96867e5ab"
+      },
+      "calls_bed": {
+        "path": "qc/predict_prenatal_twin_calls.bed.gz",
+        "size_bytes": 149,
+        "sha256": "a0c0fd2156fae339e3b48d10eae37981892d93aa6baec0ec0422808f22f334bf"
+      }
+    }
+  }
+}

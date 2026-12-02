@@ -1,0 +1,213 @@
+{
+  "schema_version": "2.0.0",
+  "overall_verdict": "WARN",
+  "worst_severity": 1,
+  "messages": [
+    "[autosomal] outlier bins = 2.44%",
+    "[female_sex] outlier bins = 1.68%",
+    "[male_sex] n_refs<150 in 360 bins (87.38%)"
+  ],
+  "parameters": {
+    "bin_size": 5000,
+    "mode": "germline",
+    "prenatal_bin_size": null,
+    "pca_components": 0,
+    "min_ref_bins": 150,
+    "flat": false,
+    "autosomal_contigs": [
+      "chr1",
+      "chr2",
+      "chr3",
+      "chr4"
+    ],
+    "sex_contigs": [
+      "chrX",
+      "chrY"
+    ],
+    "sex_signal_contig": "chrY",
+    "sex_cutoff": 0.019202,
+    "sex_source": "samplesheet",
+    "gc_corrected": true,
+    "mappability_corrected": true,
+    "fragmentomics_corrected": true,
+    "min_mappability": 0.5
+  },
+  "cohort": {
+    "sample_count": 12,
+    "sample_sexes": [
+      "female",
+      "female",
+      "female",
+      "female",
+      "female",
+      "female",
+      "male",
+      "male",
+      "male",
+      "male",
+      "male",
+      "male"
+    ],
+    "sex_inference": {
+      "cutoff": 0.019202,
+      "fractions": [
+        7e-06,
+        4e-06,
+        1.7e-05,
+        4e-06,
+        1e-05,
+        1.1e-05,
+        0.038984,
+        0.038797,
+        0.039173,
+        0.038665,
+        0.03859,
+        0.038387
+      ],
+      "passed": true,
+      "quarantined_indices": [],
+      "reason": "samplesheet"
+    }
+  },
+  "branches": {
+    "autosomal": {
+      "n_bins": 500,
+      "n_valid": 492,
+      "n_masked": 8,
+      "mask_pct": 1.6,
+      "mean_of_means": 1.139578,
+      "std_of_means": 0.218087,
+      "n_mean_outlier": 12,
+      "outlier_pct": 2.439024,
+      "n_low_refs": 0,
+      "signal_contig_metrics": null,
+      "verdict": "WARN",
+      "message": "outlier bins = 2.44%"
+    },
+    "female_sex": {
+      "n_bins": 360,
+      "n_valid": 358,
+      "n_masked": 2,
+      "mask_pct": 0.555556,
+      "mean_of_means": 1.114931,
+      "std_of_means": 0.279971,
+      "n_mean_outlier": 6,
+      "outlier_pct": 1.675978,
+      "n_low_refs": 0,
+      "signal_contig_metrics": null,
+      "verdict": "WARN",
+      "message": "outlier bins = 1.68%"
+    },
+    "male_sex": {
+      "n_bins": 420,
+      "n_valid": 412,
+      "n_masked": 8,
+      "mask_pct": 1.904762,
+      "mean_of_means": 1.188863,
+      "std_of_means": 0.305708,
+      "n_mean_outlier": 7,
+      "outlier_pct": 1.699029,
+      "n_low_refs": 360,
+      "signal_contig_metrics": {
+        "signal_contig": "chrY",
+        "n_bins": 60,
+        "n_valid": 54,
+        "unmasked_pct": 90.0,
+        "mean_of_means": 1.418811,
+        "std_of_means": 0.549349,
+        "n_mean_outlier": 5,
+        "n_low_refs": 2,
+        "n_usable": 52,
+        "usable_pct": 96.296296
+      },
+      "verdict": "WARN",
+      "message": "n_refs<150 in 360 bins (87.38%)"
+    }
+  },
+  "reference_path": "qc/reference_germline_cohort.ccnv",
+  "run": {
+    "tool": "ccnv",
+    "version": "1.2.0",
+    "core_version": "1.2.0",
+    "schema_version": "2.0.0",
+    "command": "reference",
+    "parameters": {
+      "samplesheet": "reference/synthetic_cohort/samplesheet_germline.json",
+      "prefix": "qc/reference_germline_cohort",
+      "mode": "germline",
+      "bin_size": 5000,
+      "gc": "tracks/synthetic_cohort_gc.bw",
+      "mappability": "tracks/synthetic_cohort_mappability.bw",
+      "min_cohort_size": 10,
+      "min_sex_group_size": 5,
+      "threads": 1,
+      "fasta": null,
+      "prenatal_binsize": 100000,
+      "all_contigs": false,
+      "autosomal_contig": [],
+      "sex_contig": [],
+      "sex_signal_contig": null,
+      "sex_cutoff": null,
+      "pca_components": null,
+      "max_batch_memory_mb": 256,
+      "qc_report": true,
+      "min_mappability": 0.5,
+      "checksum": true,
+      "loglevel": "WARNING"
+    },
+    "argv": [
+      "ccnv",
+      "reference",
+      "-s",
+      "reference/synthetic_cohort/samplesheet_germline.json",
+      "--prefix",
+      "qc/reference_germline_cohort",
+      "--mode",
+      "germline",
+      "--bin-size",
+      "5000",
+      "--gc",
+      "tracks/synthetic_cohort_gc.bw",
+      "--mappability",
+      "tracks/synthetic_cohort_mappability.bw",
+      "--min-cohort-size",
+      "10",
+      "--min-sex-group-size",
+      "5",
+      "--threads",
+      "1"
+    ],
+    "loglevel": "WARNING",
+    "started_at": "2026-12-02T00:00:00Z",
+    "duration_s": 0.435,
+    "inputs": {
+      "samplesheet": {
+        "path": "reference/synthetic_cohort/samplesheet_germline.json",
+        "size_bytes": 783,
+        "sha256": "bba593f73b2becf849ef3f515a5bb088738b720aebb08d32d60e41aee615507b"
+      },
+      "gc": {
+        "path": "tracks/synthetic_cohort_gc.bw",
+        "size_bytes": 7592,
+        "sha256": "4112f93e617bbd08d2f9b3edc7f90f888316c5e2ca83f4c176ff6cb8b9884049"
+      },
+      "mappability": {
+        "path": "tracks/synthetic_cohort_mappability.bw",
+        "size_bytes": 4926,
+        "sha256": "42d176838558a3f8172943f3c5bf2f123b06ca10c423af92585f6c8769efc4da"
+      },
+      "cohort": {
+        "count": 12,
+        "total_size_bytes": 413593,
+        "sha256": "bf4314ec63cb950c59f1f254e90c5c9d39e28e4356d1d4731809b1fd7a08fd14"
+      }
+    },
+    "outputs": {
+      "reference_parquet": {
+        "path": "qc/reference_germline_cohort.ccnv",
+        "size_bytes": 44233,
+        "sha256": "f9c59eb9fe49c1b955c8705a8502a59e1c4e8900fdfa503aef508cb03b2dd702"
+      }
+    }
+  }
+}
