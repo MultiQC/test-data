@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0.0",
+  "sample": "extract_single_end",
+  "bin_size": 5000,
+  "paired_end": false,
+  "contigs": 4,
+  "num_bins": 12,
+  "read_metrics": {
+    "autosomal_reads_kept": 39,
+    "effective_reads_examined": 53,
+    "effective_reads_kept": 53,
+    "filter_duplicate": 0,
+    "filter_improper_pair": 0,
+    "filter_mapq": 0,
+    "filter_no_start": 0,
+    "filter_secondary": 0,
+    "filter_supplementary": 0,
+    "filter_unmapped": 0,
+    "mate_dedup_skipped": 0,
+    "reads_filtered": 0,
+    "reads_kept": 53,
+    "reads_seen": 53,
+    "sex_reads_kept": 14
+  },
+  "fragmentomics": {
+    "paired_end": false,
+    "total_paired_fragments": 0,
+    "chromatosome_mode_bp": 166.0,
+    "core_shoulder_bp": 143.0,
+    "sizing_shift_bp": 0.0,
+    "self_referenced_peak_ratio": 0.0,
+    "dinucleosome_fraction": 0.0,
+    "high_mw_fraction": 0.0,
+    "helical_10bp_amplitude": 0.0,
+    "motif_diversity_score": 0.687688,
+    "warnings": []
+  },
+  "run": {
+    "tool": "ccnv",
+    "version": "1.2.0",
+    "core_version": "1.2.0",
+    "schema_version": "2.0.0",
+    "command": "extract",
+    "parameters": {
+      "prefix": "qc/extract_single_end",
+      "threads": 1,
+      "alignment": "extract/sample_data/single_end.bam",
+      "bin_size": 5000,
+      "fasta": null,
+      "min_mapq": 1,
+      "keep_duplicates": false,
+      "keep_secondary": false,
+      "keep_supplementary": false,
+      "allow_improper_pairs": false,
+      "all_contigs": false,
+      "checksum": true,
+      "loglevel": "WARNING"
+    },
+    "argv": [
+      "ccnv",
+      "extract",
+      "extract/sample_data/single_end.bam",
+      "--prefix",
+      "qc/extract_single_end",
+      "--threads",
+      "1"
+    ],
+    "loglevel": "WARNING",
+    "started_at": "2026-12-02T00:00:00Z",
+    "duration_s": 0.005,
+    "inputs": {
+      "alignment": {
+        "path": "extract/sample_data/single_end.bam",
+        "size_bytes": 1903,
+        "sha256": "8748236b9480318354a2b9a3225e34580f4d3372a3292cbcb6d3c8e05f2592fc"
+      }
+    },
+    "outputs": {
+      "sample_parquet": {
+        "path": "qc/extract_single_end.ccnv",
+        "size_bytes": 14430,
+        "sha256": "f6241d8652e6ae15392c6cab744bc888bffca56d62382fe7de92e87c5135aebb"
+      }
+    }
+  }
+}
