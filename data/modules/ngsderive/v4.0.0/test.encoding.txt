@@ -1,0 +1,2 @@
+File	Evidence	ProbableEncoding
+test.rna.paired_end.sorted.bam	ASCII range: 35-74	Sanger/Illumina 1.8
