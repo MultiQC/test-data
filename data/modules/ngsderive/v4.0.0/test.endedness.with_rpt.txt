@@ -1,0 +1,3 @@
+File	ReadGroup	f+l-	f-l+	f-l-	f+l+	ReadsPerTemplate	Endedness
+test.rna.paired_end.sorted.bam	overall	3521	3521	0	0	2.0	Paired-End
+test.rna.paired_end.sorted.bam	test	3521	3521	0	0	2.0	Paired-End
