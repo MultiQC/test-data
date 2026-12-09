@@ -1,0 +1,5 @@
+
+=== Error correction and assembling warnings:
+ * 0:00:03.942     7M / 141M  WARN    General                 (kmer_coverage_model.cpp   : 219)   Too many erroneous kmers, the estimates might be unreliable
+ * 0:00:05.176    26M / 219M  WARN    General                 (pair_info_count.cpp       : 203)   Estimated mean insert size 137.98 is very small compared to read length 151
+======= Warnings saved to /mnt/workflow/46/5b7dc14a09621ea90d16d49d9cf410/spades/2194826/warnings.log
