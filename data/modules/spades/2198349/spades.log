@@ -1,0 +1,156 @@
+Command line: /home/eriny/miniforge3/envs/spades/bin/spades.py	--isolate	-1	/Volumes/NGS_2/pulsenet_and_arln/UT-SH00792-261204/reads/2198349_S22_L001_R1_001.fastq.gz	-2	/Volumes/NGS_2/pulsenet_and_arln/UT-SH00792-261204/reads/2198349_S22_L001_R2_001.fastq.gz	-t	8	-m	32	-o	/Volumes/NGS_2/pulsenet_and_arln/UT-SH00792-261204/spades_out/2198349	
+
+System information:
+  SPAdes version: 4.3.0
+  Python version: 3.15.2
+  OS: Linux-7.0.0-42-generic-x86_64-with-glibc2.39
+
+Output dir: /Volumes/NGS_2/pulsenet_and_arln/UT-SH00792-261204/spades_out/2198349
+Mode: ONLY assembling (without read error correction)
+Debug mode is turned OFF
+
+Dataset parameters:
+  Isolate mode
+  Reads:
+    Library number: 1, library type: paired-end
+      orientation: fr
+      left reads: ['/Volumes/NGS_2/pulsenet_and_arln/UT-SH00792-261204/reads/2198349_S22_L001_R1_001.fastq.gz']
+      right reads: ['/Volumes/NGS_2/pulsenet_and_arln/UT-SH00792-261204/reads/2198349_S22_L001_R2_001.fastq.gz']
+      interlaced reads: not specified
+      single reads: not specified
+      merged reads: not specified
+Assembly parameters:
+  k: automatic selection based on read length
+  Repeat resolution is enabled
+  Mismatch careful mode is turned OFF
+  MismatchCorrector will be SKIPPED
+  Coverage cutoff is turned OFF
+  Assembly graph output will use GFA v1.2 format
+Other parameters:
+  Dir for temp files: /Volumes/NGS_2/pulsenet_and_arln/UT-SH00792-261204/spades_out/2198349/tmp
+  Threads: 8
+  Memory limit (in Gb): 32
+
+
+======= SPAdes pipeline started. Log can be found here: /Volumes/NGS_2/pulsenet_and_arln/UT-SH00792-261204/spades_out/2198349/spades.log
+
+/Volumes/NGS_2/pulsenet_and_arln/UT-SH00792-261204/reads/2198349_S22_L001_R1_001.fastq.gz: max reads length: 151
+/Volumes/NGS_2/pulsenet_and_arln/UT-SH00792-261204/reads/2198349_S22_L001_R2_001.fastq.gz: max reads length: 151
+
+Reads length: 151
+
+Default k-mer sizes were set to [21, 33, 55, 77] because estimated read length (151) is equal to or greater than 150
+
+===== Before start started. 
+
+
+===== Assembling started. 
+
+
+===== K21 started. 
+
+
+== Running: /home/eriny/miniforge3/envs/spades/bin/spades-core /Volumes/NGS_2/pulsenet_and_arln/UT-SH00792-261204/spades_out/2198349/K21/configs/config.info /Volumes/NGS_2/pulsenet_and_arln/UT-SH00792-261204/spades_out/2198349/K21/configs/isolate_mode.info
+
+  0:00:00.000     1M / 21M   INFO    General                 (main.cpp                  :  94)   Loaded config from "/Volumes/NGS_2/pulsenet_and_arln/UT-SH00792-261204/spades_out/2198349/K21/configs/config.info"
+  0:00:00.000     1M / 21M   INFO    General                 (main.cpp                  :  94)   Loaded config from "/Volumes/NGS_2/pulsenet_and_arln/UT-SH00792-261204/spades_out/2198349/K21/configs/isolate_mode.info"
+  0:00:00.001     1M / 21M   INFO    General                 (memory_limit.cpp          :  55)   Memory limit set to 32 Gb
+  0:00:00.001     1M / 21M   INFO    General                 (main.cpp                  : 102)   Starting SPAdes, built from N/A, git revision N/A
+  0:00:00.001     1M / 21M   INFO    General                 (main.cpp                  : 103)   Maximum k-mer length: 128
+  0:00:00.001     1M / 21M   INFO    General                 (main.cpp                  : 104)   Assembling dataset ("/Volumes/NGS_2/pulsenet_and_arln/UT-SH00792-261204/spades_out/2198349/dataset.info") with K=21
+  0:00:00.001     1M / 21M   INFO    General                 (main.cpp                  : 105)   Maximum # of threads to use (adjusted due to OMP capabilities): 8
+  0:00:00.001     1M / 21M   INFO    General                 (pipeline.cpp              : 221)   SPAdes started
+  0:00:00.001     1M / 21M   INFO    General                 (pipeline.cpp              : 234)   Starting from stage: read_conversion
+  0:00:00.001     1M / 21M   INFO    General                 (pipeline.cpp              : 245)   Two-step repeat resolution disabled
+  0:00:00.001     1M / 21M   INFO   GraphCore                (graph_core.hpp            : 582)   Graph created, vertex min_id: 3, edge min_id: 3
+  0:00:00.001     1M / 21M   INFO   GraphCore                (graph_core.hpp            : 583)   Vertex size: 48, edge size: 40
+  0:00:00.001     1M / 21M   INFO    General                 (edge_index.hpp            : 132)   Size of edge index entries: 12/8
+  0:00:00.001     1M / 21M   INFO   StageManager             (stage.cpp                 : 210)   STAGE == Binary Read Conversion (id: read_conversion)
+  0:00:00.003     1M / 21M   INFO    General                 (read_converter.cpp        :  78)   Converting reads to binary format for library #0 (takes a while)
+  0:00:00.003     1M / 21M   INFO    General                 (read_converter.cpp        :  99)   Converting paired reads
+  0:00:00.458    81M / 120M  INFO    General                 (binary_converter.cpp      : 127)   16384 reads processed
+  0:00:00.472    81M / 123M  INFO    General                 (binary_converter.cpp      : 127)   32768 reads processed
+  0:00:00.493    81M / 126M  INFO    General                 (binary_converter.cpp      : 127)   65536 reads processed
+  0:00:00.664    81M / 160M  INFO    General                 (binary_converter.cpp      : 127)   131072 reads processed
+  0:00:01.109    52M / 191M  INFO    General                 (binary_converter.cpp      : 127)   262144 reads processed
+  0:00:01.726     0M / 227M  INFO    General                 (binary_converter.cpp      : 127)   524288 reads processed
+  0:00:03.185     0M / 279M  INFO    General                 (binary_converter.cpp      : 127)   1048576 reads processed
+  0:00:06.026     0M / 309M  INFO    General                 (binary_converter.cpp      : 127)   2097152 reads processed
+  0:00:08.072     0M / 337M  INFO    General                 (binary_converter.cpp      : 143)   2832750 reads written
+  0:00:08.089     0M / 337M  INFO    General                 (read_converter.cpp        : 113)   Converting single reads
+  0:00:08.106     0M / 337M  INFO    General                 (binary_converter.cpp      : 143)   0 reads written
+  0:00:08.107     0M / 337M  INFO    General                 (read_converter.cpp        : 119)   Converting merged reads
+  0:00:08.114     0M / 337M  INFO    General                 (binary_converter.cpp      : 143)   0 reads written
+  0:00:11.094     1M / 337M  INFO   StageManager             (stage.cpp                 : 210)   STAGE == de Bruijn graph construction (id: construction)
+  0:00:11.120     1M / 337M  INFO    General                 (construction.cpp          : 150)   Max read length 151
+  0:00:11.120     1M / 337M  INFO    General                 (construction.cpp          : 156)   Average read length 142.474
+  0:00:11.120     1M / 337M  INFO    General                 (stage.cpp                 : 120)   PROCEDURE == k+1-mer counting (id: construction:kpomer_counting)
+  0:00:11.120     1M / 337M  INFO    General                 (kmer_index_builder.hpp    : 308)   Splitting kmer instances into 80 files using 8 threads. This might take a while.
+  0:00:11.141     1M / 337M  INFO    General                 (file_limit.hpp            :  43)   Open file limit set to 1024
+  0:00:11.142     1M / 337M  INFO    General                 (kmer_splitter.hpp         :  96)   Memory available for splitting buffers: 1.33332 Gb
+  0:00:11.142     1M / 337M  INFO    General                 (kmer_splitter.hpp         : 104)   Using cell size of 838860
+  0:00:17.958  4641M / 4641M INFO    General                 (kmer_splitters.hpp        : 128)   Processed 8704031 reads
+  0:00:20.008  4641M / 4641M INFO    General                 (kmer_splitters.hpp        : 128)   Processed 11331000 reads
+  0:00:20.009     1M / 4464M INFO    General                 (kmer_splitters.hpp        : 134)   Used 11331000 reads
+  0:00:20.211     1M / 4464M INFO    General                 (kmer_index_builder.hpp    : 314)   Starting k-mer counting.
+  0:00:20.992     1M / 4464M INFO    General                 (kmer_index_builder.hpp    : 325)   K-mer counting done. There are 8255971 kmers in total.
+  0:00:20.992     1M / 4464M INFO    General                 (stage.cpp                 : 120)   PROCEDURE == Extension index construction (id: construction:extension_index_construction)
+  0:00:21.027     1M / 4464M INFO   K-mer Index Building     (kmer_index_builder.hpp    : 503)   Building kmer index
+  0:00:21.027     1M / 4464M INFO    General                 (kmer_index_builder.hpp    : 308)   Splitting kmer instances into 80 files using 8 threads. This might take a while.
+  0:00:21.048     1M / 4464M INFO    General                 (file_limit.hpp            :  43)   Open file limit set to 1024
+  0:00:21.049     1M / 4464M INFO    General                 (kmer_splitter.hpp         :  96)   Memory available for splitting buffers: 1.33331 Gb
+  0:00:21.049     1M / 4464M INFO    General                 (kmer_splitter.hpp         : 104)   Using cell size of 838860
+  0:00:21.934  4641M / 4641M INFO    General                 (kmer_splitters.hpp        : 197)   Processed 8255971 kmers
+  0:00:21.935  4641M / 4641M INFO    General                 (kmer_splitters.hpp        : 202)   Used 8255971 kmers.
+  0:00:21.936     1M / 4464M INFO    General                 (kmer_index_builder.hpp    : 314)   Starting k-mer counting.
+  0:00:22.592     1M / 4464M INFO    General                 (kmer_index_builder.hpp    : 325)   K-mer counting done. There are 8142879 kmers in total.
+  0:00:22.592     1M / 4464M INFO   K-mer Index Building     (kmer_index_builder.hpp    : 460)   Building perfect hash indices
+  0:00:22.762     8M / 4464M INFO   K-mer Index Building     (kmer_index_builder.hpp    : 496)   Index built. Total 8142879 kmers, 5941584 bytes occupied (5.83733 bits per kmer).
+  0:00:22.762     8M / 4464M INFO    General                 (kmer_index_builder.hpp    : 191)   Merging final buckets.
+  0:00:23.424    16M / 4464M INFO   DeBruijnExtensionIndexBu (kmer_extension_index_build: 101)   Building k-mer extensions from k+1-mers
+  0:00:23.800    16M / 4464M INFO   DeBruijnExtensionIndexBu (kmer_extension_index_build: 106)   Building k-mer extensions from k+1-mers finished.
+  0:00:23.802    15M / 4464M INFO    General                 (stage.cpp                 : 120)   PROCEDURE == Early tip clipping (id: construction:early_tip_clipper)
+  0:00:23.802    15M / 4464M INFO    General                 (construction.cpp          : 298)   Early tip clipper length bound set as (RL - K)
+  0:00:23.802    15M / 4464M INFO   Early tip clipping       (early_simplification.hpp  :  48)   Early tip clipping
+  0:00:24.223    25M / 4464M INFO   Early tip clipping       (early_simplification.hpp  :  83)   #tipped junctions: 116191
+  0:00:24.233    25M / 4464M INFO   Early tip clipping       (early_simplification.hpp  :  94)   Clipped tips: 117250
+  0:00:24.234    15M / 4464M INFO   Early tip clipping       (early_simplification.hpp  :  50)   1404823 22-mers were removed by early tip clipper
+  0:00:24.234    15M / 4464M INFO    General                 (stage.cpp                 : 120)   PROCEDURE == Condensing graph (id: construction:graph_condensing)
+  0:00:24.262    16M / 4464M INFO   UnbranchingPathExtractor (debruijn_graph_constructor: 324)   Extracting unbranching paths
+  0:00:24.655    22M / 4464M INFO   UnbranchingPathExtractor (debruijn_graph_constructor: 348)   Extracting unbranching paths finished. 334751 sequences extracted
+  0:00:24.880    22M / 4464M INFO   UnbranchingPathExtractor (debruijn_graph_constructor: 362)   Collecting perfect loops
+  0:00:25.001    22M / 4464M INFO   UnbranchingPathExtractor (debruijn_graph_constructor: 395)   Collecting perfect loops finished. 0 loops collected
+  0:00:25.005    22M / 4464M INFO   DeBruijnGraphConstructor (debruijn_graph_constructor: 597)   Sorting edges...
+  0:00:25.015    22M / 4464M INFO   DeBruijnGraphConstructor (debruijn_graph_constructor: 602)   Edges sorted
+  0:00:25.015    22M / 4464M INFO    General                 (debruijn_graph_constructor: 511)   Total 669502 edges to create
+  0:00:25.015    48M / 4464M INFO    General                 (debruijn_graph_constructor: 514)   Collecting link records
+  0:00:25.156    59M / 4464M INFO    General                 (debruijn_graph_constructor: 521)   Total short graph edges: 614368
+  0:00:25.157    59M / 4464M INFO    General                 (debruijn_graph_constructor: 523)   Ordering link records
+  0:00:25.167    59M / 4464M INFO    General                 (debruijn_graph_constructor: 529)   Sorting done
+  0:00:25.170    61M / 4464M INFO    General                 (debruijn_graph_constructor: 542)   Sorting LinkRecords...
+  0:00:25.175    61M / 4464M INFO    General                 (debruijn_graph_constructor: 548)   LinkRecords sorted
+  0:00:25.175    61M / 4464M INFO    General                 (debruijn_graph_constructor: 550)   Total 221659 vertices to create
+  0:00:25.175    82M / 4464M INFO    General                 (debruijn_graph_constructor: 553)   Connecting the graph
+  0:00:25.472    64M / 4464M INFO    General                 (stage.cpp                 : 120)   PROCEDURE == Filling coverage indices (PHM) (id: construction:coverage_filling_phm)
+  0:00:25.472    64M / 4464M INFO   K-mer Index Building     (kmer_index_builder.hpp    : 460)   Building perfect hash indices
+  0:00:25.601    70M / 4464M INFO   K-mer Index Building     (kmer_index_builder.hpp    : 496)   Index built. Total 8255971 kmers, 6022808 bytes occupied (5.83607 bits per kmer).
+  0:00:25.631   102M / 4464M INFO    General                 (coverage_hash_map_builder.:  49)   Collecting k-mer coverage information from reads, this takes a while.
+  0:00:45.606   102M / 4464M INFO    General                 (construction.cpp          : 400)   Filling coverage and flanking coverage from PHM
+  0:00:45.945   102M / 4464M INFO    General                 (coverage_filling.hpp      :  83)   Processed 669469 edges
+  0:00:46.010    50M / 4464M INFO   StageManager             (stage.cpp                 : 210)   STAGE == EC Threshold Finding (id: ec_threshold_finder)
+  0:00:46.018    51M / 4464M INFO    General                 (kmer_coverage_model.cpp   : 182)   Kmer coverage valley at: 14
+  0:00:46.018    50M / 4464M INFO    General                 (kmer_coverage_model.cpp   : 202)   K-mer histogram maximum: 160
+  0:00:46.018    50M / 4464M INFO    General                 (kmer_coverage_model.cpp   : 238)   Estimated median coverage: 164. Coverage mad: 31.1346
+  0:00:46.018    50M / 4464M INFO    General                 (kmer_coverage_model.cpp   : 260)   Fitting coverage model
+  0:00:46.278    51M / 4464M INFO    General                 (kmer_coverage_model.cpp   : 296)   ... iteration 2
+  0:00:47.060    51M / 4464M INFO    General                 (kmer_coverage_model.cpp   : 296)   ... iteration 4
+  0:00:49.772    51M / 4464M INFO    General                 (kmer_coverage_model.cpp   : 296)   ... iteration 8
+Ctrl + C pressed, killing jobs...
+
+SPAdes log can be found here: /Volumes/NGS_2/pulsenet_and_arln/UT-SH00792-261204/spades_out/2198349/spades.log
+
+Thank you for using SPAdes! If you use it in your research, please cite:
+
+  Prjibelski, A., Antipov, D., Meleshko, D., Lapidus, A. and Korobeynikov, A., 2020. Using SPAdes de novo assembler. Current protocols in bioinformatics, 70(1), p.e102.
+  doi.org/10.1002/cpbi.102
+
