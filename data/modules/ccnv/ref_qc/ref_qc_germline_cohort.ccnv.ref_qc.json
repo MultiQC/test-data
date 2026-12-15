@@ -1,0 +1,197 @@
+{
+  "schema_version": "2.0.0",
+  "overall_verdict": "PASS",
+  "worst_severity": 0,
+  "messages": [],
+  "parameters": {
+    "bin_size": 5000,
+    "mode": "germline",
+    "prenatal_bin_size": null,
+    "pca_components": 2,
+    "min_ref_bins": 150,
+    "flat": false,
+    "autosomal_contigs": [
+      "chr1",
+      "chr2",
+      "chr3",
+      "chr4"
+    ],
+    "sex_contigs": [
+      "chrX",
+      "chrY"
+    ],
+    "sex_signal_contig": "chrY",
+    "sex_cutoff": 0.019202,
+    "sex_source": "samplesheet",
+    "gc_corrected": true,
+    "mappability_corrected": true,
+    "fragmentomics_corrected": true,
+    "min_mappability": 0.5
+  },
+  "cohort": {
+    "sample_count": 12,
+    "sample_sexes": [
+      "female",
+      "female",
+      "female",
+      "female",
+      "female",
+      "female",
+      "male",
+      "male",
+      "male",
+      "male",
+      "male",
+      "male"
+    ],
+    "sex_inference": {
+      "cutoff": 0.019202,
+      "fractions": [
+        7e-06,
+        4e-06,
+        1.7e-05,
+        4e-06,
+        1e-05,
+        1.1e-05,
+        0.038984,
+        0.038797,
+        0.039173,
+        0.038665,
+        0.03859,
+        0.038387
+      ],
+      "passed": true,
+      "quarantined_indices": [],
+      "reason": "samplesheet"
+    },
+    "screening": {
+      "action": "exclude",
+      "input_sample_count": 14,
+      "retained_sample_count": 12,
+      "flagged_count": 2,
+      "excluded_count": 2,
+      "flagged_indices": [
+        3,
+        11
+      ],
+      "reason_counts": {
+        "autosomal_imbalance": 1,
+        "high_dispersion": 1,
+        "low_depth": 1
+      },
+      "flagged_reasons": {
+        "3": [
+          "low_depth",
+          "high_dispersion"
+        ],
+        "11": [
+          "autosomal_imbalance"
+        ]
+      },
+      "flagged_metrics": {
+        "3": {
+          "relative_depth": 0.1423,
+          "dispersion_mad": 0.1842,
+          "dispersion_ratio": 3.412,
+          "dispersion_z": 7.85
+        },
+        "11": {
+          "relative_depth": 0.9814,
+          "abnormal_contigs": {
+            "chr2": {
+              "ratio": 1.4821,
+              "z_mad": 12.64
+            }
+          }
+        }
+      }
+    }
+  },
+  "branches": {
+    "autosomal": {
+      "n_bins": 500,
+      "n_valid": 496,
+      "n_masked": 4,
+      "mask_pct": 0.8,
+      "mean_of_means": 0.982145,
+      "std_of_means": 0.164321,
+      "n_mean_outlier": 3,
+      "outlier_pct": 0.604839,
+      "n_low_refs": 0,
+      "signal_contig_metrics": null,
+      "verdict": "PASS",
+      "message": ""
+    },
+    "female_sex": {
+      "n_bins": 360,
+      "n_valid": 358,
+      "n_masked": 2,
+      "mask_pct": 0.555556,
+      "mean_of_means": 1.012487,
+      "std_of_means": 0.215632,
+      "n_mean_outlier": 2,
+      "outlier_pct": 0.558659,
+      "n_low_refs": 0,
+      "signal_contig_metrics": null,
+      "verdict": "PASS",
+      "message": ""
+    },
+    "male_sex": {
+      "n_bins": 420,
+      "n_valid": 414,
+      "n_masked": 6,
+      "mask_pct": 1.428571,
+      "mean_of_means": 1.045812,
+      "std_of_means": 0.241098,
+      "n_mean_outlier": 3,
+      "outlier_pct": 0.724638,
+      "n_low_refs": 0,
+      "signal_contig_metrics": {
+        "signal_contig": "chrY",
+        "n_bins": 60,
+        "n_valid": 56,
+        "unmasked_pct": 93.333333,
+        "mean_of_means": 1.214532,
+        "std_of_means": 0.412876,
+        "n_mean_outlier": 0,
+        "n_low_refs": 0,
+        "n_usable": 56,
+        "usable_pct": 100.0
+      },
+      "verdict": "PASS",
+      "message": ""
+    }
+  },
+  "reference_path": "qc/ref_qc_germline_cohort.ccnv",
+  "run": {
+    "tool": "ccnv",
+    "version": "1.4.0",
+    "core_version": "1.4.0",
+    "schema_version": "2.0.0",
+    "command": "ref-qc",
+    "parameters": {
+      "reference": "qc/ref_qc_germline_cohort.ccnv",
+      "prefix": "qc/ref_qc_germline_cohort",
+      "checksum": true,
+      "loglevel": "WARNING"
+    },
+    "argv": [
+      "ccnv",
+      "ref-qc",
+      "qc/ref_qc_germline_cohort.ccnv",
+      "--prefix",
+      "qc/ref_qc_germline_cohort"
+    ],
+    "loglevel": "WARNING",
+    "started_at": "2026-12-15T00:00:00Z",
+    "duration_s": 0.118,
+    "inputs": {
+      "reference": {
+        "path": "qc/ref_qc_germline_cohort.ccnv",
+        "size_bytes": 44233,
+        "sha256": "f9c59eb9fe49c1b955c8705a8502a59e1c4e8900fdfa503aef508cb03b2dd702"
+      }
+    },
+    "outputs": {}
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": "2.0.0",
+  "bin_size": 5000,
+  "contigs": 4,
+  "num_bins": 12,
+  "valid_bins": 11,
+  "masked_bins": 1,
+  "mean_gc": 0.43125,
+  "contig_lengths": {
+    "chr1": 20000,
+    "chr2": 15000,
+    "chrX": 15000,
+    "chrY": 10000
+  },
+  "run": {
+    "tool": "ccnv",
+    "version": "1.4.0",
+    "core_version": "1.4.0",
+    "schema_version": "2.0.0",
+    "command": "ref-gc",
+    "parameters": {
+      "fasta": "extract/sample_data/synthetic_ref.fa",
+      "prefix": "qc/ref_gc_synthetic",
+      "bin_size": 5000,
+      "all_contigs": false,
+      "threads": 1,
+      "checksum": true,
+      "loglevel": "WARNING"
+    },
+    "argv": [
+      "ccnv",
+      "ref-gc",
+      "extract/sample_data/synthetic_ref.fa",
+      "--prefix",
+      "qc/ref_gc_synthetic",
+      "--bin-size",
+      "5000",
+      "--threads",
+      "1"
+    ],
+    "loglevel": "WARNING",
+    "started_at": "2026-12-15T00:00:00Z",
+    "duration_s": 0.042,
+    "inputs": {
+      "fasta": {
+        "path": "extract/sample_data/synthetic_ref.fa",
+        "size_bytes": 68232,
+        "sha256": "75f274c1d8917de39aa32290fb18a63de8c5a0fb0839d96c18a32adf3bd66707"
+      }
+    },
+    "outputs": {
+      "gc_track": {
+        "path": "qc/ref_gc_synthetic.gc.ccnv",
+        "size_bytes": 1842,
+        "sha256": "a4d9f1b8c6e230715f092d8c7a3b4e16f20598c4d1e7a2b3c5f8e1d9a0b2c4e6"
+      }
+    }
+  }
+}
