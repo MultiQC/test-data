@@ -1,0 +1,11 @@
+PASS	Basic Statistics	ERR2020549.fastq.gz
+PASS	Per base sequence quality	ERR2020549.fastq.gz
+FAIL	Per tile sequence quality	ERR2020549.fastq.gz
+PASS	Per sequence quality scores	ERR2020549.fastq.gz
+WARN	Per base sequence content	ERR2020549.fastq.gz
+FAIL	Per sequence GC content	ERR2020549.fastq.gz
+PASS	Per base N content	ERR2020549.fastq.gz
+WARN	Sequence Length Distribution	ERR2020549.fastq.gz
+PASS	Sequence Duplication Levels	ERR2020549.fastq.gz
+PASS	Overrepresented sequences	ERR2020549.fastq.gz
+PASS	Adapter Content	ERR2020549.fastq.gz
