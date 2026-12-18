@@ -1,0 +1,2 @@
+File	TotalReads	ForwardPct	ReversePct	Predicted
+test.rna.paired_end.sorted.bam	344	87.21%	12.79%	Stranded-Forward

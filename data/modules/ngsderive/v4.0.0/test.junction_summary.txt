@@ -1,0 +1,2 @@
+File	TotalJunctions	TotalSpliceEvents	KnownJunctions	PartialNovelJunctions	CompleteNovelJunctions	KnownSplicedReads	PartialNovelSplicedReads	CompleteNovelSplicedReads
+test.rna.paired_end.sorted.bam	17	133	0	0	17	0	0	133

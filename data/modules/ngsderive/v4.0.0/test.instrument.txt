@@ -1,0 +1,2 @@
+File	Instrument	Confidence	Basis
+test.rna.paired_end.sorted.bam	multiple instruments	unknown confidence	multiple instruments were detected in this sample
