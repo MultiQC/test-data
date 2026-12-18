@@ -1,0 +1,2 @@
+"SampleID"	"Haplogroup"	"Rank"	"Quality"	"Range"	"Not_Found_Polys"	"Found_Polys"	"Remaining_Polys"	"AAC_In_Remainings"	"Input_Sample"
+"JK2974"	"H"	"1"	"0.8911"	"1-16569"	""	"263G 750G 1438G 4769G 8860G 15326G"	"146C (localPrivateMutation) 310.1T (globalPrivateMutation) 3106d (globalPrivateMutation) 5252A (localPrivateMutation) 8277C (localPrivateMutation) 12941T (globalPrivateMutation)"	"12941T [A202V| Codon 2 | ND5 ]"	"146C 263G 310.1T 750G 1438G 3106d 4769G 5252A 8277C 8860G 12941T 15326G"
