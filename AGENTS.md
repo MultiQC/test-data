@@ -23,6 +23,12 @@ module tests after the pull request here is merged.
 
 - Put them in `data/modules/<module_id>/`. Use subdirectories for tool versions or scenarios
   (for example `v0.12.4/`, `paired_end/`) when the module must handle more than one.
+- Files for a bug in a MultiQC module are its regression test. If the bug is a crash or a
+  warning, MultiQC's module run test fails on them until the fix is in; if it gives wrong
+  values, the MultiQC pull request adds a test that reads them and checks the corrected values.
+  Put them in a subdirectory named after the MultiQC issue,
+  `issue_<number>/` or `issue_<number>_<short_description>/` (for example
+  `bclconvert/issue_2290_zero_yield/`). Use the pull request number if there is no issue.
 - Use real output from the tool. Do not hand-write or edit files. If a case can only be made
   synthetically, say so in the README.
 - Keep files small. The repository is already large and every clone and CI run downloads it.
