@@ -1,0 +1,4 @@
+
+=== Error correction and assembling warnings:
+ * 0:00:39.834    11M / 1313M WARN    General                 (kmer_coverage_model.cpp   : 367)   Failed to determine erroneous kmer threshold. Threshold set to: 0
+======= Warnings saved to /mnt/workflow/e9/acb3ad6b0db9cd2293d4f373a920b9/spades/3736328/warnings.log
