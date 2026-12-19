@@ -1,0 +1,2 @@
+"SampleID"	"Haplogroup"	"Rank"	"Quality"	"Range"	"Not_Found_Polys"	"Found_Polys"	"Remaining_Polys"	"AAC_In_Remainings"	"Input_Sample"
+"JK2950"	"H6b"	"1"	"0.9700"	"1-16569"	""	"239C 263G 750G 1438G 4769G 8860G 14040A 15326G 16300G 16362C 16482G"	"310.1T (globalPrivateMutation) 6926T (globalPrivateMutation) 16214T (localPrivateMutation)"	""	"239C 263G 310.1T 750G 1438G 4769G 6926T 8860G 14040A 15326G 16214T 16300G 16362C 16482G"

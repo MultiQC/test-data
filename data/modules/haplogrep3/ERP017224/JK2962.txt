@@ -1,0 +1,2 @@
+"SampleID"	"Haplogroup"	"Rank"	"Quality"	"Range"	"Not_Found_Polys"	"Found_Polys"	"Remaining_Polys"	"AAC_In_Remainings"	"Input_Sample"
+"JK2962"	"H13c1"	"1"	"0.8945"	"1-16569"	""	"263G 750G 1438G 4769G 5568G 8206A 8860G 14872T 15326G"	"150T (localPrivateMutation) 310.1T (globalPrivateMutation) 14318C (localPrivateMutation) 15773A (localPrivateMutation)"	"14318C [N119S| Codon 2 | ND6 ] 15773A [V343M| Codon 1 | CYTB ]"	"150T 263G 310.1T 750G 1438G 4769G 5568G 8206A 8860G 14318C 14872T 15326G 15773A"

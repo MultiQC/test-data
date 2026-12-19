@@ -1,0 +1,2 @@
+"SampleID"	"Haplogroup"	"Rank"	"Quality"	"Range"	"Not_Found_Polys"	"Found_Polys"	"Remaining_Polys"	"AAC_In_Remainings"	"Input_Sample"
+"JK2896"	"HV1b2"	"1"	"0.9275"	"1-16569"	"152C 16189C"	"263G 750G 1438G 2706G 3547G 4769G 6023A 7028T 8014T 8860G 12696C 15218G 15326G 16067T"	"3398C (localPrivateMutation) 15758G (localPrivateMutation) 16356C (localPrivateMutation) 16519C (hotspot)"	"3398C [M31T| Codon 2 | ND1 ] 15758G [I338V| Codon 1 | CYTB ]"	"263G 750G 1438G 2706G 3398C 3547G 4769G 6023A 7028T 8014T 8860G 12696C 15218G 15326G 15758G 16067T 16356C 16519C"
