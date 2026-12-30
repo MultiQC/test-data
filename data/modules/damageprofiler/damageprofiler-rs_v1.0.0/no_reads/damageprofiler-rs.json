@@ -1,0 +1,227 @@
+{
+  "tool_name": "damageprofiler-rs",
+  "tool_version": "1.0.0",
+  "format_version": "1.8",
+  "input": "no_reads.sam",
+  "reference": null,
+  "settings": {
+    "command": "profile",
+    "positions": "native",
+    "window": 25,
+    "around": 0,
+    "library": "ds",
+    "treatment": "none",
+    "pairs": "fragments",
+    "excluded_flags": ["unmapped", "secondary", "supplementary", "qc_fail", "duplicate"],
+    "required_flags": [],
+    "min_mapping_quality": 0,
+    "only_merged": false,
+    "min_length": null,
+    "max_length": null,
+    "min_base_quality": 0,
+    "by": [],
+    "min_reads_per_stratum": 1,
+    "subsample": null,
+    "seed": null,
+    "max_reads": null,
+    "references": null,
+    "regions": null,
+    "mask": null
+  },
+  "reads": {
+    "records": 0,
+    "stopped_at_max_reads": false,
+    "not_sampled": 0,
+    "used": 0,
+    "filtered": {
+      "unmapped": 0,
+      "secondary": 0,
+      "supplementary": 0,
+      "qc_fail": 0,
+      "duplicate": 0,
+      "paired": 0,
+      "proper_pair": 0,
+      "mate_unmapped": 0,
+      "reverse": 0,
+      "mate_reverse": 0,
+      "first": 0,
+      "last": 0,
+      "without_required_flags": 0,
+      "mapping_quality": 0,
+      "not_merged": 0,
+      "length": 0,
+      "no_base_qualities": 0
+    },
+    "skipped": {
+      "md_unusable": 0,
+      "past_reference_end": 0,
+      "unplaced": 0
+    },
+    "md_replaced_by_reference": 0,
+    "md_differs_from_reference": 0,
+    "first_mates": 0,
+    "last_mates": 0,
+    "masked": 0
+  },
+  "reference_composition": null,
+  "strata_counted": 0,
+  "strata": [
+    {
+      "name": "all",
+      "reads": 0,
+      "reads_forward": 0,
+      "reads_reverse": 0,
+      "length": null,
+      "damage": {
+        "5p": {
+          "C>T": [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null],
+          "G>A": [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]
+        },
+        "3p": {
+          "C>T": [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null],
+          "G>A": [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]
+        }
+      },
+      "deamination": {
+        "5p": {
+          "substitution": "C>T",
+          "frequencies": [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]
+        },
+        "3p": {
+          "substitution": "G>A",
+          "frequencies": [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]
+        }
+      },
+      "pattern": {
+        "library": {
+          "seen": null,
+          "agrees": null,
+          "by_cpg": false
+        },
+        "treatment": {
+          "seen": null,
+          "agrees": null
+        },
+        "sites": {
+          "5p_first_c_to_t": {
+            "sites": 0,
+            "changed": 0,
+            "rate": null
+          },
+          "5p_second_c_to_t": {
+            "sites": 0,
+            "changed": 0,
+            "rate": null
+          },
+          "5p_background_c_to_t": {
+            "sites": 0,
+            "changed": 0,
+            "rate": null
+          },
+          "5p_first_cpg_c_to_t": {
+            "sites": 0,
+            "changed": 0,
+            "rate": null
+          },
+          "3p_last_c_to_t": {
+            "sites": 0,
+            "changed": 0,
+            "rate": null
+          },
+          "3p_last_g_to_a": {
+            "sites": 0,
+            "changed": 0,
+            "rate": null
+          },
+          "3p_cpg_c_to_t": {
+            "sites": 0,
+            "changed": 0,
+            "rate": null
+          },
+          "3p_cpg_g_to_a": {
+            "sites": 0,
+            "changed": 0,
+            "rate": null
+          }
+        }
+      },
+      "lengths": {
+        "+": [],
+        "-": []
+      },
+      "edit_distance": [],
+      "edit_distance_stats": null,
+      "identity": [],
+      "identity_stats": null,
+      "counts": [],
+      "composition": {
+        "5p": {
+          "+": {
+            "A": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "C": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "G": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "T": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "N": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+          },
+          "-": {
+            "A": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "C": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "G": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "T": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "N": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+          }
+        },
+        "3p": {
+          "+": {
+            "A": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "C": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "G": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "T": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "N": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+          },
+          "-": {
+            "A": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "C": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "G": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "T": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+            "N": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+          }
+        }
+      },
+      "flanks": {
+        "5p": {
+          "+": {
+            "A": [],
+            "C": [],
+            "G": [],
+            "T": [],
+            "N": []
+          },
+          "-": {
+            "A": [],
+            "C": [],
+            "G": [],
+            "T": [],
+            "N": []
+          }
+        },
+        "3p": {
+          "+": {
+            "A": [],
+            "C": [],
+            "G": [],
+            "T": [],
+            "N": []
+          },
+          "-": {
+            "A": [],
+            "C": [],
+            "G": [],
+            "T": [],
+            "N": []
+          }
+        }
+      }
+    }
+  ]
+}
